@@ -2,4 +2,4 @@
 node=20.11.0
 terraform=1.5.0
 kubectl=1.28.0
-helm=3.12.0
+helm=4.3.3
